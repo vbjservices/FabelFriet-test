@@ -4,11 +4,11 @@ const CHATBOT_CONFIG = {
   title: "Support Assistant",
 
   // Bubble iconen
-  bubbleIconClosed: "./Assets/ChatImage.png",
-  bubbleIconOpen:   "./Assets/dropDown.png",
+  bubbleIconClosed: "./ChatImage.png",
+  bubbleIconOpen:   "./dropDown.png",
 
   // Avatar in de chat header
-  agentAvatar: "./Assets/ChatImage.png",
+  agentAvatar: "./ChatImage.png",
 
   headers: {},
 
@@ -27,7 +27,7 @@ const CHATBOT_CONFIG = {
 
   // Watermark (optioneel)
   watermark: {
-    image: "./Assets/plastic_molecules1.png",
+    image: "./plastic_molecules1.png",
     mode: "center",       // "center" of "tile"
     text: "",             // bv. "© Dimensio"
     opacity: 0.6
@@ -352,4 +352,5 @@ const CHATBOT_CONFIG = {
 
   // Welkomstbericht (markdown)
   addMsg('bot', renderMarkdown("Hoi! Waar kan ik je mee helpen?\n\n- Productvragen\n- Bestellingen\n- Levering & retour"), false, true);
+
 })();
